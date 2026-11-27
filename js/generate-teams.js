@@ -1169,7 +1169,7 @@ async function saveMatch() {
                     group_id: currentGroupId,
                     title,
                     pitch_name: pitchName,
-                    match_date: matchDateTime,
+                    match_date: new Date(matchDateTime).toISOString(),
                     created_by: user.id,
                     status: "planned"
                 })
