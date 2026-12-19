@@ -272,8 +272,8 @@ function getPlayerName(
             );
 
         return (
-            profile?.nickname ||
             profile?.full_name ||
+            profile?.nickname ||
             "Oyuncu"
         );
 
