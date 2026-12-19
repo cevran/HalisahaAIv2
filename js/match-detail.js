@@ -631,8 +631,8 @@ function renderPitchLayout({
                 );
 
             return (
-                profile?.nickname ||
                 profile?.full_name ||
+                profile?.nickname ||
                 "Oyuncu"
             );
 
